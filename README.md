@@ -1,4 +1,4 @@
-# Stocksence - Stock Market Prediction & Analysis Platform
+# Stocksense - Stock Market Prediction & Analysis Platform
 
 **StockSense** is a comprehensive web-based stock market prediction and analysis platform built with Flask. It provides real-time market data, AI-powered price predictions, news analysis, and comprehensive market insights for Indian stock market (NSE) investors and traders.
 
